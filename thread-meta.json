@@ -1,0 +1,14 @@
+{
+  "platform": "discord",
+  "thread_id": "1504633568679428186",
+  "workspace_root": "/Users/abc/.hermes/thread-workspaces/1504633568679428186/offer-acceptance-mvp-demo",
+  "site_root": "/Users/abc/.hermes/thread-workspaces/1504633568679428186/offer-acceptance-mvp-demo/site",
+  "port_range": {
+    "start": 45720,
+    "end": 45739
+  },
+  "runtime_port": 45720,
+  "app_name": "内定承諾率向上支援デモ",
+  "scope": "Public browser demo with mock data for student and admin MVP",
+  "created_by": "Hermes Agent"
+}
